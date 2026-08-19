@@ -1,0 +1,47 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Frozza.Api/Frozza.Api.csproj" />
+    <Project Path="src/Frozza.BuildingBlocks/Frozza.BuildingBlocks.csproj" />
+    <Project Path="src/Frozza.Platform/Frozza.Platform.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Assets/">
+    <Project Path="src/Modules/Assets/Frozza.Modules.Assets/Frozza.Modules.Assets.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Crm/">
+    <Project Path="src/Modules/Crm/Frozza.Modules.Crm/Frozza.Modules.Crm.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Finance/">
+    <Project Path="src/Modules/Finance/Frozza.Modules.Finance/Frozza.Modules.Finance.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Hrms/">
+    <Project Path="src/Modules/Hrms/Frozza.Modules.Hrms/Frozza.Modules.Hrms.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Inventory/">
+    <Project Path="src/Modules/Inventory/Frozza.Modules.Inventory/Frozza.Modules.Inventory.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Manufacturing/">
+    <Project Path="src/Modules/Manufacturing/Frozza.Modules.Manufacturing/Frozza.Modules.Manufacturing.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Pos/">
+    <Project Path="src/Modules/Pos/Frozza.Modules.Pos/Frozza.Modules.Pos.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Procurement/">
+    <Project Path="src/Modules/Procurement/Frozza.Modules.Procurement/Frozza.Modules.Procurement.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Projects/">
+    <Project Path="src/Modules/Projects/Frozza.Modules.Projects/Frozza.Modules.Projects.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Quality/">
+    <Project Path="src/Modules/Quality/Frozza.Modules.Quality/Frozza.Modules.Quality.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Reporting/">
+    <Project Path="src/Modules/Reporting/Frozza.Modules.Reporting/Frozza.Modules.Reporting.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Sales/">
+    <Project Path="src/Modules/Sales/Frozza.Modules.Sales/Frozza.Modules.Sales.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Service/">
+    <Project Path="src/Modules/Service/Frozza.Modules.Service/Frozza.Modules.Service.csproj" />
+  </Folder>
+</Solution>

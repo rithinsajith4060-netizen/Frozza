@@ -1,0 +1,39 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.nupkg
+project.lock.json
+artifacts/
+
+## Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+.npm
+.vite/
+
+## Env / secrets
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+**/secrets.json
+
+## IDE
+.idea/
+*.swp
+.DS_Store
+
+## Logs
+logs/
+*.log
+
+## Coverage / test
+TestResults/
+coverage/
